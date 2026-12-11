@@ -1,0 +1,1 @@
+# TabelPeriodik_50426692_Nabil_Attaqi
